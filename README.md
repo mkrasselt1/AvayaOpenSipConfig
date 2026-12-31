@@ -7,7 +7,7 @@ Tested Working: Avaya 9641G
 4. Reboot the phone - wait for the second time the phone offers you "press star for admin menu"
 5. Enter the Code 27238 as in the DHCP Option and select factory reset and restart again
 6. Wait for the phone to be booted up for the second time
-7. Set up an HTTP Server and note down IP Adress
+7. Set up an HTTP Server and note down IP Address
 8. Create folder with lowercase macadress without separators
 9. Upload 46xxsettings.txt as well as language and sip firmware files for your phone from avaya website
 10. Add a DHCP Reservation for this phone and add DHCP Option 242 to character String "HTTPDIR=/MACADRESS/,HTTPPORT=80,HTTPSRVR=IP.ADDRESS.OF.SERVER,SIG=2" - remember to change mac address to the phones mac and ip adress of the http server
